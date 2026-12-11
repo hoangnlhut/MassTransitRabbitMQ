@@ -1,0 +1,6 @@
+@MassRabit.Producer.API_HostAddress = http://localhost:5083
+
+GET {{MassRabit.Producer.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

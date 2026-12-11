@@ -2,5 +2,7 @@
   <Folder Name="/Solution items/">
     <File Path="docker-compose.Dev.Infrastructure.yaml" />
   </Folder>
-  <Folder Name="/src/" />
+  <Folder Name="/src/">
+    <Project Path="src/MassRabit.Producer.API/MassRabit.Producer.API.csproj" />
+  </Folder>
 </Solution>
