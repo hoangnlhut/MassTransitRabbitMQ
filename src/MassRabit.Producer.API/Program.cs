@@ -1,4 +1,6 @@
 
+using MassRabit.Producer.API.DependencyInjection.Extensions;
+
 namespace MassRabit.Producer.API
 {
     public class Program
@@ -12,6 +14,9 @@ namespace MassRabit.Producer.API
             builder.Services.AddControllers();
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
             builder.Services.AddOpenApi();
+
+            // Add Masstransit configuration
+            builder.Services.AddConfigMasstransitRabbitMQ(builder.Configuration);
 
             var app = builder.Build();
 
