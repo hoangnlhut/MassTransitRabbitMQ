@@ -3,6 +3,7 @@
     <File Path="docker-compose.Dev.Infrastructure.yaml" />
   </Folder>
   <Folder Name="/src/">
+    <Project Path="MassRabit.Contract/MassRabit.Contract.csproj" Id="8efd7261-f209-491f-8e1e-a6f13d695860" />
     <Project Path="src/MassRabit.Producer.API/MassRabit.Producer.API.csproj" />
   </Folder>
 </Solution>
