@@ -1,0 +1,11 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace MassRabit.Contract.Abstractions.IMessage
+{
+    public interface INotificationEvent : IMessage
+    {
+
+    }
+}
