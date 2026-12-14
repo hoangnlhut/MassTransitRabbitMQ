@@ -7,7 +7,7 @@ namespace MassRabit.Contract.IntegrationEvents
 {
     public static class DomainEvent
     {
-        public record EmailNotification : INotificationEvent
+        public record EmailNotificationEvent : INotificationEvent
         {
             public Guid Id { get; set; }
             public DateTimeOffset TimeStamp { get; set; }
@@ -17,7 +17,7 @@ namespace MassRabit.Contract.IntegrationEvents
             public Guid TransactionId { get; set; }
         }
 
-        public record SmsNotification : INotificationEvent
+        public record SmsNotificationEvent : INotificationEvent
         {
             public Guid Id { get; set; }
             public DateTimeOffset TimeStamp { get; set; }
