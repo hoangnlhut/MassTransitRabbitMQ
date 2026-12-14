@@ -10,6 +10,11 @@
     <PackageReference Include="MassTransit" Version="9.3.0" />
     <PackageReference Include="MassTransit.RabbitMQ" Version="9.3.0" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.16" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="10.3.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MassRabit.Contract\MassRabit.Contract.csproj" />
   </ItemGroup>
 
 </Project>

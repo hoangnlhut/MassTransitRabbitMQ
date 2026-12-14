@@ -24,6 +24,12 @@ namespace MassRabit.Producer.API
             if (app.Environment.IsDevelopment())
             {
                 app.MapOpenApi();
+
+                // Serves the interactive Swagger UI at /swagger
+                app.UseSwaggerUI(options =>
+                {
+                    options.SwaggerEndpoint("/openapi/v1.json", "v1");
+                });
             }
 
             app.UseHttpsRedirection();
