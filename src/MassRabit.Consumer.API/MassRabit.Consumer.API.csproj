@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
@@ -11,11 +11,18 @@
     <PackageReference Include="MassTransit.RabbitMQ" Version="9.3.0" />
     <PackageReference Include="MediatR" Version="15.0.0" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.16" />
+    <PackageReference Include="Serilog.AspNetCore" Version="10.0.0" />
     <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="10.3.1" />
   </ItemGroup>
 
   <ItemGroup>
     <Folder Include="Controllers\" />
+    <Folder Include="MessageBus\Consumer\Commands\" />
+    <Folder Include="Usecases\V1\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\MassRabit.Contract\MassRabit.Contract.csproj" />
   </ItemGroup>
 
 </Project>
