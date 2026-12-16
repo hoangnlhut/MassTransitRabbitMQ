@@ -18,7 +18,7 @@
   <ItemGroup>
     <Folder Include="Controllers\" />
     <Folder Include="MessageBus\Consumer\Commands\" />
-    <Folder Include="Usecases\V1\" />
+    <Folder Include="Usecases\Commands\" />
   </ItemGroup>
 
   <ItemGroup>

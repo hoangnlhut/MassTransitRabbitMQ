@@ -23,6 +23,9 @@ namespace MassRabit.Consumer.API
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
             builder.Services.AddOpenApi();
 
+            //Add MediaR
+            builder.Services.AddConfigureMediatR();
+
             //Add MassTransit RabbitMQ configuration
             builder.Services.AddConfigMasstransitRabbitMQ(builder.Configuration);
 
