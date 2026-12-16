@@ -7,6 +7,16 @@ namespace MassRabit.Consumer.API.DependencyInjection.Extensions
 {
     public static class ServiceCollectionExtension
     {
+        public static IServiceCollection AddConfigureMediatR(this IServiceCollection services)
+        {
+            services.AddMediatR(cfg =>
+            {
+                cfg.RegisterServicesFromAssembly(typeof(Program).Assembly);
+            });
+
+            return services;
+        }
+
         public static IServiceCollection AddConfigMasstransitRabbitMQ(this IServiceCollection services, IConfiguration configuration)
         {
             var masstransitConfig = new MasstransitConfiguration();
