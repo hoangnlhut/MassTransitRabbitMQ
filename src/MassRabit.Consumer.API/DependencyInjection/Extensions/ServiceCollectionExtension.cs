@@ -28,8 +28,13 @@ namespace MassRabit.Consumer.API.DependencyInjection.Extensions
                 cfg.AddConsumers(Assembly.GetExecutingAssembly());
 
                 //rename exchange and queue for only consumer
+                /* 
+                 * Exchange: SendEmaiWhenReceivedEmailEvent => Exchange: send-email-when-received-email-event
+                 * Queue:    SendEmaiWhenReceivedEmailEvent => Queue: send-email-when-received-email-event
+                 */
                 cfg.SetKebabCaseEndpointNameFormatter();
 
+                
                 cfg.UsingRabbitMq((context, bus) =>
                 {
                     bus.Host(masstransitConfig.Host, masstransitConfig.VHost, h =>
@@ -37,6 +42,9 @@ namespace MassRabit.Consumer.API.DependencyInjection.Extensions
                         h.Username(masstransitConfig.Username);
                         h.Password(masstransitConfig.Password);
                     });
+
+                    //Rename for RootExchange and setup for Consumer also
+                    bus.MessageTopology.SetEntityNameFormatter(new KebabCaseEntityNameFormatter());
 
                     //config receive endpoint for each consumer to create exchange and queue
                     bus.ConfigureEndpoints(context);
