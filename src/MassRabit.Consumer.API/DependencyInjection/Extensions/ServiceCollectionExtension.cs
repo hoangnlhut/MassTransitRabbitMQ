@@ -22,21 +22,24 @@ namespace MassRabit.Consumer.API.DependencyInjection.Extensions
             var masstransitConfig = new MasstransitConfiguration();
             configuration.GetSection(nameof(MasstransitConfiguration)).Bind(masstransitConfig);
 
-            services.AddMassTransit(mt =>
+            services.AddMassTransit(cfg =>
             {
                 // Add Consumers
-                mt.AddConsumers(Assembly.GetExecutingAssembly());
+                cfg.AddConsumers(Assembly.GetExecutingAssembly());
 
-                mt.UsingRabbitMq((context, cfg) =>
+                //rename exchange and queue for only consumer
+                cfg.SetKebabCaseEndpointNameFormatter();
+
+                cfg.UsingRabbitMq((context, bus) =>
                 {
-                    cfg.Host(masstransitConfig.Host, masstransitConfig.VHost, h =>
+                    bus.Host(masstransitConfig.Host, masstransitConfig.VHost, h =>
                     {
                         h.Username(masstransitConfig.Username);
                         h.Password(masstransitConfig.Password);
                     });
 
-                    //config receive endpoint for each consumer
-                    cfg.ConfigureEndpoints(context);
+                    //config receive endpoint for each consumer to create exchange and queue
+                    bus.ConfigureEndpoints(context);
                 });
             });
             return services;
