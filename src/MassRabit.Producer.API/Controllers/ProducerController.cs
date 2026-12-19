@@ -6,7 +6,7 @@ using MassRabit.Contract.Constants;
 namespace MassRabit.Producer.API.Controllers
 {
     [ApiController]
-    [Route("[controller]")]
+    [Route("api/[controller]/[action]")]
     public class ProducerController : ControllerBase
     {
         private readonly IPublishEndpoint _publishEndpoint;
@@ -19,7 +19,7 @@ namespace MassRabit.Producer.API.Controllers
         [HttpPost(Name = "publish-sms-notification")]
         public async Task<ActionResult> PublishSmsNotificationEvent()
         {
-            await _publishEndpoint.Publish(new DomainEvent.SmsNotificationEvent
+            var smsNotificationEvent = new DomainEvent.SmsNotificationEvent
             {
                 Id = Guid.CreateVersion7(),
                 TimeStamp = DateTimeOffset.UtcNow,
@@ -27,7 +27,29 @@ namespace MassRabit.Producer.API.Controllers
                 Description = "This is a test sms notification",
                 Type = NotificationType.sms,
                 TransactionId = Guid.CreateVersion7()
-            });
+            };
+
+            using var cancellationTokenSource = new CancellationTokenSource(TimeSpan.FromSeconds(30));
+            await _publishEndpoint.Publish(smsNotificationEvent, cancellationTokenSource.Token);
+
+            return Ok();
+        }
+
+        [HttpPost(Name = "publish-email-notification")]
+        public async Task<ActionResult> PublishEmailNotificationEvent()
+        {
+            var emailNotificationEvent = new DomainEvent.EmailNotificationEvent
+            {
+                Id = Guid.CreateVersion7(),
+                TimeStamp = DateTimeOffset.UtcNow,
+                Name = "Test Email",
+                Description = "This is a test email notification",
+                Type = NotificationType.email,
+                TransactionId = Guid.CreateVersion7()
+            };
+
+            using var cancellationTokenSource = new CancellationTokenSource(TimeSpan.FromSeconds(30));
+            await _publishEndpoint.Publish(emailNotificationEvent, cancellationTokenSource.Token);
 
             return Ok();
         }
