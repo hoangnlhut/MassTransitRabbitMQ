@@ -19,7 +19,7 @@ namespace MassRabit.Producer.API.Controllers
         [HttpPost(Name = "publish-sms-notification")]
         public async Task<ActionResult> PublishSmsNotificationEvent()
         {
-            var smsNotificationEvent = new DomainEvent.SmsNotificationEvent
+            var smsNotificationEvent = new DomainEvent.SmsNotification
             {
                 Id = Guid.CreateVersion7(),
                 TimeStamp = DateTimeOffset.UtcNow,
@@ -38,7 +38,7 @@ namespace MassRabit.Producer.API.Controllers
         [HttpPost(Name = "publish-email-notification")]
         public async Task<ActionResult> PublishEmailNotificationEvent()
         {
-            var emailNotificationEvent = new DomainEvent.EmailNotificationEvent
+            var emailNotificationEvent = new DomainEvent.EmailNotification
             {
                 Id = Guid.CreateVersion7(),
                 TimeStamp = DateTimeOffset.UtcNow,
