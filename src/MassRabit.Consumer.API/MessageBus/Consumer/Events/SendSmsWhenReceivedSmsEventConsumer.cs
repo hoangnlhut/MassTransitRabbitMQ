@@ -4,7 +4,7 @@ using MediatR;
 
 namespace MassRabit.Consumer.API.MessageBus.Consumer.Events
 {
-    public class SendSmsWhenReceivedSmsEventConsumer : Consumer<DomainEvent.SmsNotificationEvent>
+    public class SendSmsWhenReceivedSmsEventConsumer : Consumer<DomainEvent.SmsNotification>
     {
         public SendSmsWhenReceivedSmsEventConsumer(ISender sender) : base(sender)
         {
