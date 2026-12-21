@@ -3,7 +3,7 @@
 namespace MassRabit.Contract.Abstractions.IMessage
 {
     [ExcludeFromTopology]
-    public interface INotificationEvent : IMessage
+    public interface INotification : IMessage
     {
 
     }
