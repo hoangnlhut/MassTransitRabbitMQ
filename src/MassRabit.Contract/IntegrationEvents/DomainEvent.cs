@@ -19,7 +19,7 @@ namespace MassRabit.Contract.IntegrationEvents
         }
 
         //Command
-        public record SmsNotificationEvent : INotification
+        public record SmsNotification : INotification
         {
             public Guid Id { get; set; }
             public DateTimeOffset TimeStamp { get; set; }
