@@ -10,12 +10,16 @@ namespace MassRabit.Producer.API.Controllers
     public class ProducerController : ControllerBase
     {
         private readonly IPublishEndpoint _publishEndpoint;
+        private readonly IBus _bus;
 
-        public ProducerController(IPublishEndpoint publishEndpoint)
+        public ProducerController(IPublishEndpoint publishEndpoint, IBus bus)
         {
             _publishEndpoint = publishEndpoint;
+            _bus = bus;
         }
 
+
+        //Send Command BY using Ibus
         [HttpPost(Name = "publish-sms-notification")]
         public async Task<ActionResult> PublishSmsNotificationEvent()
         {
@@ -29,12 +33,17 @@ namespace MassRabit.Producer.API.Controllers
                 TransactionId = Guid.CreateVersion7()
             };
 
+            //need to know endpoint name to send command
+            var endpoint = await _bus.GetSendEndpoint(new Uri($"queue:{}"));
+
+
             using var cancellationTokenSource = new CancellationTokenSource(TimeSpan.FromSeconds(30));
             await _publishEndpoint.Publish(smsNotificationEvent, cancellationTokenSource.Token);
 
             return Ok();
         }
 
+        //Send Event BY using IPublishEndpoint
         [HttpPost(Name = "publish-email-notification")]
         public async Task<ActionResult> PublishEmailNotificationEvent()
         {
@@ -53,5 +62,7 @@ namespace MassRabit.Producer.API.Controllers
 
             return Ok();
         }
+
+        private static Uri Address<T>() => new Uri($"queue:{KebabCaseEndpointNameFormatter.Instance.SanitizeName(typeof(T).Name)}");
     }
 }
