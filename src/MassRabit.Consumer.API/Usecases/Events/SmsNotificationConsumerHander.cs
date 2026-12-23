@@ -3,10 +3,10 @@ using MediatR;
 
 namespace MassRabit.Consumer.API.Usecases.Events
 {
-    public class SendSmsEventConsumerHander : IRequestHandler<DomainEvent.SmsNotification>
+    public class SmsNotificationConsumerHander : IRequestHandler<DomainEvent.SmsNotification>
     {
-        private readonly ILogger<SendSmsEventConsumerHander> _logger;
-        public SendSmsEventConsumerHander(ILogger<SendSmsEventConsumerHander> logger)
+        private readonly ILogger<SmsNotificationConsumerHander> _logger;
+        public SmsNotificationConsumerHander(ILogger<SmsNotificationConsumerHander> logger)
         {
             _logger = logger;
         }

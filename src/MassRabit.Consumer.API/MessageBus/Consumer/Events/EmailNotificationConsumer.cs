@@ -4,9 +4,9 @@ using MediatR;
 
 namespace MassRabit.Consumer.API.MessageBus.Consumer.Events
 {
-    public class SendSmsWhenReceivedSmsEventConsumer : Consumer<DomainEvent.SmsNotification>
+    public class EmailNotificationConsumer : Consumer<DomainEvent.EmailNotification>
     {
-        public SendSmsWhenReceivedSmsEventConsumer(ISender sender) : base(sender)
+        public EmailNotificationConsumer(ISender sender) : base(sender)
         {
         }
     }

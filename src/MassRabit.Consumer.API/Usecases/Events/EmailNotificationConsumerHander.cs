@@ -3,10 +3,10 @@ using MediatR;
 
 namespace MassRabit.Consumer.API.Usecases.Events
 {
-    public class SendEmailEventConsumerHander : IRequestHandler<DomainEvent.EmailNotification>
+    public class EmailNotificationConsumerHander : IRequestHandler<DomainEvent.EmailNotification>
     {
-        private readonly ILogger<SendEmailEventConsumerHander> _logger;
-        public SendEmailEventConsumerHander(ILogger<SendEmailEventConsumerHander> logger)
+        private readonly ILogger<EmailNotificationConsumerHander> _logger;
+        public EmailNotificationConsumerHander(ILogger<EmailNotificationConsumerHander> logger)
         {
             _logger = logger;
         }
