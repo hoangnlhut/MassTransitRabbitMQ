@@ -19,9 +19,9 @@ namespace MassRabit.Producer.API.Controllers
         }
 
 
-        //Send Command BY using Ibus
+        //Send Event BY using IPublishEndpoint
         [HttpPost(Name = "publish-sms-notification")]
-        public async Task<ActionResult> PublishSmsNotificationEvent()
+        public async Task<IActionResult> PublishSmsNotificationEvent()
         {
             var smsNotificationEvent = new DomainEvent.SmsNotification
             {
@@ -33,9 +33,6 @@ namespace MassRabit.Producer.API.Controllers
                 TransactionId = Guid.CreateVersion7()
             };
 
-            //need to know endpoint name to send command
-            var endpoint = await _bus.GetSendEndpoint(new Uri($"queue:{}"));
-
 
             using var cancellationTokenSource = new CancellationTokenSource(TimeSpan.FromSeconds(30));
             await _publishEndpoint.Publish(smsNotificationEvent, cancellationTokenSource.Token);
@@ -45,7 +42,7 @@ namespace MassRabit.Producer.API.Controllers
 
         //Send Event BY using IPublishEndpoint
         [HttpPost(Name = "publish-email-notification")]
-        public async Task<ActionResult> PublishEmailNotificationEvent()
+        public async Task<IActionResult> PublishEmailNotificationEvent()
         {
             var emailNotificationEvent = new DomainEvent.EmailNotification
             {
@@ -59,6 +56,29 @@ namespace MassRabit.Producer.API.Controllers
 
             using var cancellationTokenSource = new CancellationTokenSource(TimeSpan.FromSeconds(30));
             await _publishEndpoint.Publish(emailNotificationEvent, cancellationTokenSource.Token);
+
+            return Ok();
+        }
+
+
+        //Send Command bY IBus
+        [HttpPost(Name = "send-notification")]
+        public async Task<IActionResult> SendNotificationCommand()
+        {
+            var emailNotificationEvent = new Command.CommandSendNotification
+            {
+                Id = Guid.CreateVersion7(),
+                TimeStamp = DateTimeOffset.UtcNow,
+                Name = "Test Email Command",
+                Description = "This is a test email notification Command",
+                Type = NotificationType.email,
+                TransactionId = Guid.CreateVersion7()
+            };
+
+            var endpoint = await _bus.GetSendEndpoint(Address<Command.CommandSendNotification>());
+
+            using var cancellationTokenSource = new CancellationTokenSource(TimeSpan.FromSeconds(30));
+            await endpoint.Send(emailNotificationEvent, cancellationTokenSource.Token);
 
             return Ok();
         }

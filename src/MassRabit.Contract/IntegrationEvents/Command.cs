@@ -5,7 +5,7 @@ namespace MassRabit.Contract.IntegrationEvents
     public static class Command
     {
         //Command
-        public record SmsNotification : INotification
+        public record CommandSendNotification : INotification
         {
             public Guid Id { get; set; }
             public DateTimeOffset TimeStamp { get; set; }
