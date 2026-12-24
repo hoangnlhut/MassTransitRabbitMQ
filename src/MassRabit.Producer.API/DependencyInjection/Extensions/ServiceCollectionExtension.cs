@@ -1,5 +1,8 @@
-﻿using MassRabit.Producer.API.DependencyInjection.Options;
+﻿using MassRabit.Contract.Abstractions.IMessage;
+using MassRabit.Contract.IntegrationEvents;
+using MassRabit.Producer.API.DependencyInjection.Options;
 using MassTransit;
+using RabbitMQ.Client;
 
 namespace MassRabit.Producer.API.DependencyInjection.Extensions
 {
@@ -19,6 +22,23 @@ namespace MassRabit.Producer.API.DependencyInjection.Extensions
                         h.Username(masstransitConfig.Username);
                         h.Password(masstransitConfig.Password);
                     });
+
+                    #region Config for topic mode
+                    bus.Message<INotification>(x => x.SetEntityName(masstransitConfig.ExchangeName));
+
+                    bus.Publish<INotification>(x =>
+                    {
+                        x.Durable = true; //defaut true
+                        x.AutoDelete = false; //default false
+                        x.ExchangeType = ExchangeType.Topic;
+                    });
+
+                    bus.Send<INotification>(x =>
+                    {
+                        //use type fied of message for routing key : email | sms |.....
+                        x.UseRoutingKeyFormatter(context => context.Message.Type.ToString());
+                    });
+                    #endregion
 
 
                     //Rename for RootExchange and setup for both Producer and Consumer also
