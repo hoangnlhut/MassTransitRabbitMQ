@@ -6,6 +6,7 @@ using System.Text;
 
 namespace MassRabit.Contract.Abstractions.IMessage
 {
+    [ExcludeFromTopology]
     public interface IMessage : IRequest
     {
         public Guid Id { get; set; }

@@ -2,7 +2,7 @@
 
 namespace MassRabit.Contract.Abstractions.IMessage
 {
-    [ExcludeFromTopology]
+    //[ExcludeFromTopology]
     public interface INotification : IMessage
     {
         public Guid Id { get; set; }
