@@ -8,7 +8,7 @@
         public string Password { get; set; }
         public string ExchangeName { get; set; }
         public string ExchangeType { get; set; }
-        public string SendQueueName { get; set; }
+        public string SmsQueueName { get; set; }
         public string EmailQueueName { get; set; }
     }
 }

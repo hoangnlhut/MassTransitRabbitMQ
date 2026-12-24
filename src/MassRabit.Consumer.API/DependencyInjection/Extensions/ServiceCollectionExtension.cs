@@ -1,6 +1,8 @@
 ﻿using MassRabit.Consumer.API.DependencyInjection.Options;
 using MassRabit.Consumer.API.MessageBus.Consumer.Events;
+using MassRabit.Contract.Constants;
 using MassTransit;
+using RabbitMQ.Client;
 using System.Reflection;
 
 namespace MassRabit.Consumer.API.DependencyInjection.Extensions
@@ -27,13 +29,15 @@ namespace MassRabit.Consumer.API.DependencyInjection.Extensions
                 // Add Consumers
                 cfg.AddConsumers(Assembly.GetExecutingAssembly());
 
+                // add only one consumer for testing purpose
+                //cfg.AddConsumer<SmsNotificationConsumer>();
+
                 //rename exchange and queue for only consumer
                 /* 
                  * Exchange: SendEmaiWhenReceivedEmailEvent => Exchange: send-email-when-received-email-event
                  * Queue:    SendEmaiWhenReceivedEmailEvent => Queue: send-email-when-received-email-event
                  */
                 cfg.SetKebabCaseEndpointNameFormatter();
-
                 
                 cfg.UsingRabbitMq((context, bus) =>
                 {
@@ -42,6 +46,38 @@ namespace MassRabit.Consumer.API.DependencyInjection.Extensions
                         h.Username(masstransitConfig.Username);
                         h.Password(masstransitConfig.Password);
                     });
+
+                    #region Config for topic mode
+                    //Receive for Sms
+                    bus.ReceiveEndpoint(masstransitConfig.SmsQueueName, re =>
+                    {
+                        re.ConfigureConsumeTopology = false;
+                        re.ConfigureConsumer<SmsNotificationConsumer>(context);
+
+                        re.Bind(masstransitConfig.ExchangeName, e =>
+                        {
+                            e.Durable = true; //defaut true
+                            e.AutoDelete = false; //default false
+                            e.RoutingKey = NotificationType.sms;
+                            e.ExchangeType = ExchangeType.Topic; // default fanout
+                        });
+                    });
+
+                    //Receive for Email
+                    bus.ReceiveEndpoint(masstransitConfig.EmailQueueName, re =>
+                    {
+                        re.ConfigureConsumeTopology = false;
+                        re.ConfigureConsumer<EmailNotificationConsumer>(context);
+
+                        re.Bind(masstransitConfig.ExchangeName, e =>
+                        {
+                            e.Durable = true; //defaut true
+                            e.AutoDelete = false; //default false
+                            e.RoutingKey = NotificationType.email;
+                            e.ExchangeType = ExchangeType.Topic; // default fanout
+                        });
+                    });
+                    #endregion
 
                     //Rename for RootExchange and setup for Consumer also
                     bus.MessageTopology.SetEntityNameFormatter(new KebabCaseEntityNameFormatter());
