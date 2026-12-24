@@ -10,5 +10,6 @@
         public string ExchangeType { get; set; }
         public string SmsQueueName { get; set; }
         public string EmailQueueName { get; set; }
+        public string FaxQueueName { get; set; }
     }
 }

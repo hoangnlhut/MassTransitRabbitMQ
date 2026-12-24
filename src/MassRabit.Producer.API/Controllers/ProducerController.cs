@@ -40,6 +40,28 @@ namespace MassRabit.Producer.API.Controllers
             return Ok();
         }
 
+
+        //Send Event fax BY using IPublishEndpoint
+        [HttpPost(Name = "publish-fax-notification")]
+        public async Task<IActionResult> PublishFaxNotificationEvent()
+        {
+            var faxNotificationEvent = new DomainEvent.FaxNotification
+            {
+                Id = Guid.CreateVersion7(),
+                TimeStamp = DateTimeOffset.UtcNow,
+                Name = "Test Fax",
+                Description = "This is a test fax notification",
+                Type = NotificationType.fax,
+                TransactionId = Guid.CreateVersion7()
+            };
+
+
+            using var cancellationTokenSource = new CancellationTokenSource(TimeSpan.FromSeconds(30));
+            await _publishEndpoint.Publish(faxNotificationEvent, cancellationTokenSource.Token);
+
+            return Ok();
+        }
+
         //Send Event BY using IPublishEndpoint
         [HttpPost(Name = "publish-email-notification")]
         public async Task<IActionResult> PublishEmailNotificationEvent()
