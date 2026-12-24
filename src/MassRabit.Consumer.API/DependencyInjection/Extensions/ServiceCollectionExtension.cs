@@ -77,6 +77,21 @@ namespace MassRabit.Consumer.API.DependencyInjection.Extensions
                             e.ExchangeType = ExchangeType.Topic; // default fanout
                         });
                     });
+
+                    //Receive for FAx
+                    bus.ReceiveEndpoint(masstransitConfig.FaxQueueName, re =>
+                    {
+                        re.ConfigureConsumeTopology = false;
+                        re.ConfigureConsumer<FaxNotificationConsumer>(context);
+
+                        re.Bind(masstransitConfig.ExchangeName, e =>
+                        {
+                            e.Durable = true; //defaut true
+                            e.AutoDelete = false; //default false
+                            e.RoutingKey = NotificationType.fax;
+                            e.ExchangeType = ExchangeType.Topic; // default fanout
+                        });
+                    });
                     #endregion
 
                     //Rename for RootExchange and setup for Consumer also
