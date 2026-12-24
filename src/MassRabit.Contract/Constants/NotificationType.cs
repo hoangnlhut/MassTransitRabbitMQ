@@ -8,5 +8,6 @@ namespace MassRabit.Contract.Constants
     {
         public static string sms => nameof(sms);
         public static string email => nameof(email);
+        public static string fax => nameof(fax);
     }
 }
