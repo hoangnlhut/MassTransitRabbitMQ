@@ -1,16 +1,25 @@
 
 using MassRabit.Producer.API.DependencyInjection.Extensions;
+using Serilog;
 
 namespace MassRabit.Producer.API
 {
     public class Program
     {
-        public static void Main(string[] args)
+        public static async Task Main(string[] args)
         {
             var builder = WebApplication.CreateBuilder(args);
 
-            // Add services to the container.
+            // configure serilog
+            Log.Logger = new LoggerConfiguration()
+                .ReadFrom.Configuration(builder.Configuration)
+                .CreateLogger();
 
+            builder.Logging.ClearProviders().AddSerilog();
+            builder.Host.UseSerilog();
+
+
+            // Add services to the container.
             builder.Services.AddControllers();
             // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
             builder.Services.AddOpenApi();
@@ -39,7 +48,21 @@ namespace MassRabit.Producer.API
 
             app.MapControllers();
 
-            app.Run();
+            try
+            {
+                await app.RunAsync();
+                Log.Information("Stop Cleanly");
+            }
+            catch (Exception ex)
+            {
+                Log.Fatal(ex, "An unhanded exception occurred during bootstrapping");
+                await app.StopAsync();
+            }
+            finally
+            {
+                Log.CloseAndFlush();
+                await app.DisposeAsync();
+            }
         }
     }
 }
