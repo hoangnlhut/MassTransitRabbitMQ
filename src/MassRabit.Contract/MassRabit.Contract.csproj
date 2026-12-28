@@ -9,6 +9,11 @@
   <ItemGroup>
     <PackageReference Include="MassTransit" Version="9.3.0" />
     <PackageReference Include="MediatR" Version="15.0.0" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="JsonConverters\" />
   </ItemGroup>
 
 </Project>

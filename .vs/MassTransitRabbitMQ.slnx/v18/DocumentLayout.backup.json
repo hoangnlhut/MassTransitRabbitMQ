@@ -3,16 +3,56 @@
   "WorkspaceRootPath": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.consumer.api\\dependencyinjection\\options\\masstransitconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|solutionrelative:src\\massrabit.consumer.api\\dependencyinjection\\options\\masstransitconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.consumer.api\\dependencyinjection\\extensions\\servicecollectionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|solutionrelative:src\\massrabit.consumer.api\\dependencyinjection\\extensions\\servicecollectionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0338E198-EF8C-7640-0CF4-9D21BCB4D1B6}|src\\MassRabit.Contract\\MassRabit.Contract.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.contract\\constants\\notificationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0338E198-EF8C-7640-0CF4-9D21BCB4D1B6}|src\\MassRabit.Contract\\MassRabit.Contract.csproj|solutionrelative:src\\massrabit.contract\\constants\\notificationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D73B73B7-0665-90C4-0B3E-11BE530E93C9}|src\\MassRabit.Producer.API\\MassRabit.Producer.API.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.producer.api\\dependencyinjection\\options\\masstransitconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D73B73B7-0665-90C4-0B3E-11BE530E93C9}|src\\MassRabit.Producer.API\\MassRabit.Producer.API.csproj|solutionrelative:src\\massrabit.producer.api\\dependencyinjection\\options\\masstransitconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0338E198-EF8C-7640-0CF4-9D21BCB4D1B6}|src\\MassRabit.Contract\\MassRabit.Contract.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.contract\\integrationevents\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0338E198-EF8C-7640-0CF4-9D21BCB4D1B6}|src\\MassRabit.Contract\\MassRabit.Contract.csproj|solutionrelative:src\\massrabit.contract\\integrationevents\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D73B73B7-0665-90C4-0B3E-11BE530E93C9}|src\\MassRabit.Producer.API\\MassRabit.Producer.API.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.producer.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D73B73B7-0665-90C4-0B3E-11BE530E93C9}|src\\MassRabit.Producer.API\\MassRabit.Producer.API.csproj|solutionrelative:src\\massrabit.producer.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.consumer.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|solutionrelative:src\\massrabit.consumer.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.consumer.api\\usecases\\events\\faxnotificationconsumerhander.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|solutionrelative:src\\massrabit.consumer.api\\usecases\\events\\faxnotificationconsumerhander.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.consumer.api\\usecases\\events\\emailnotificationconsumerhander.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|solutionrelative:src\\massrabit.consumer.api\\usecases\\events\\emailnotificationconsumerhander.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.consumer.api\\messagebus\\consumer\\events\\smsnotificationconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|solutionrelative:src\\massrabit.consumer.api\\messagebus\\consumer\\events\\smsnotificationconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D73B73B7-0665-90C4-0B3E-11BE530E93C9}|src\\MassRabit.Producer.API\\MassRabit.Producer.API.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.producer.api\\dependencyinjection\\extensions\\servicecollectionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D73B73B7-0665-90C4-0B3E-11BE530E93C9}|src\\MassRabit.Producer.API\\MassRabit.Producer.API.csproj|solutionrelative:src\\massrabit.producer.api\\dependencyinjection\\extensions\\servicecollectionextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.consumer.api\\usecases\\events\\emailnotificationconsumerhander.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|solutionrelative:src\\massrabit.consumer.api\\usecases\\events\\emailnotificationconsumerhander.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D73B73B7-0665-90C4-0B3E-11BE530E93C9}|src\\MassRabit.Producer.API\\MassRabit.Producer.API.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.producer.api\\controllers\\producercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D73B73B7-0665-90C4-0B3E-11BE530E93C9}|src\\MassRabit.Producer.API\\MassRabit.Producer.API.csproj|solutionrelative:src\\massrabit.producer.api\\controllers\\producercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0338E198-EF8C-7640-0CF4-9D21BCB4D1B6}|src\\MassRabit.Contract\\MassRabit.Contract.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.contract\\integrationevents\\domainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0338E198-EF8C-7640-0CF4-9D21BCB4D1B6}|src\\MassRabit.Contract\\MassRabit.Contract.csproj|solutionrelative:src\\massrabit.contract\\integrationevents\\domainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.consumer.api\\usecases\\commands\\commandsendnotificationconsumerhander.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -23,24 +63,8 @@
       "RelativeMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|solutionrelative:src\\massrabit.consumer.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0338E198-EF8C-7640-0CF4-9D21BCB4D1B6}|src\\MassRabit.Contract\\MassRabit.Contract.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.contract\\integrationevents\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0338E198-EF8C-7640-0CF4-9D21BCB4D1B6}|src\\MassRabit.Contract\\MassRabit.Contract.csproj|solutionrelative:src\\massrabit.contract\\integrationevents\\command.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{D73B73B7-0665-90C4-0B3E-11BE530E93C9}|src\\MassRabit.Producer.API\\MassRabit.Producer.API.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.producer.api\\controllers\\producercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D73B73B7-0665-90C4-0B3E-11BE530E93C9}|src\\MassRabit.Producer.API\\MassRabit.Producer.API.csproj|solutionrelative:src\\massrabit.producer.api\\controllers\\producercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.consumer.api\\messagebus\\consumer\\events\\emailnotificationconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|solutionrelative:src\\massrabit.consumer.api\\messagebus\\consumer\\events\\emailnotificationconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0338E198-EF8C-7640-0CF4-9D21BCB4D1B6}|src\\MassRabit.Contract\\MassRabit.Contract.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.contract\\integrationevents\\domainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0338E198-EF8C-7640-0CF4-9D21BCB4D1B6}|src\\MassRabit.Contract\\MassRabit.Contract.csproj|solutionrelative:src\\massrabit.contract\\integrationevents\\domainevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.consumer.api\\messagebus\\consumer\\events\\smsnotificationconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{03A71CEC-CA0C-4BCD-804D-65997896B155}|src\\MassRabit.Consumer.API\\MassRabit.Consumer.API.csproj|solutionrelative:src\\massrabit.consumer.api\\messagebus\\consumer\\events\\smsnotificationconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0338E198-EF8C-7640-0CF4-9D21BCB4D1B6}|src\\MassRabit.Contract\\MassRabit.Contract.csproj|e:\\project_camxoaaaa\\self_training_folder\\.net_projects\\a999_dotnet_microservices\\trandongcourse\\masstransitrabbitmq\\src\\massrabit.contract\\abstractions\\imessage\\inotification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -88,16 +112,29 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "ServiceCollectionExtension.cs",
               "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Consumer.API\\DependencyInjection\\Extensions\\ServiceCollectionExtension.cs",
               "RelativeDocumentMoniker": "src\\MassRabit.Consumer.API\\DependencyInjection\\Extensions\\ServiceCollectionExtension.cs",
               "ToolTip": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Consumer.API\\DependencyInjection\\Extensions\\ServiceCollectionExtension.cs",
               "RelativeToolTip": "src\\MassRabit.Consumer.API\\DependencyInjection\\Extensions\\ServiceCollectionExtension.cs",
-              "ViewState": "AgIAACwAAAAAAAAAAAAAAFEAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAQwFcAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-15T03:00:43.298Z",
               "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotificationType.cs",
+              "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Contract\\Constants\\NotificationType.cs",
+              "RelativeDocumentMoniker": "src\\MassRabit.Contract\\Constants\\NotificationType.cs",
+              "ToolTip": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Contract\\Constants\\NotificationType.cs",
+              "RelativeToolTip": "src\\MassRabit.Contract\\Constants\\NotificationType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T08:15:15.626Z",
               "EditorCaption": ""
             },
             {
@@ -106,7 +143,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 17,
               "Title": "CommandSendNotificationConsumer.cs",
               "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Consumer.API\\MessageBus\\Consumer\\Commands\\CommandSendNotificationConsumer.cs",
               "RelativeDocumentMoniker": "src\\MassRabit.Consumer.API\\MessageBus\\Consumer\\Commands\\CommandSendNotificationConsumer.cs",
@@ -119,7 +156,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 20,
               "Title": "SmsNotificationConsumerHander.cs",
               "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Consumer.API\\Usecases\\Events\\SmsNotificationConsumerHander.cs",
               "RelativeDocumentMoniker": "src\\MassRabit.Consumer.API\\Usecases\\Events\\SmsNotificationConsumerHander.cs",
@@ -132,7 +169,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 21,
               "Title": "appsettings.json",
               "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Consumer.API\\appsettings.json",
               "RelativeDocumentMoniker": "src\\MassRabit.Consumer.API\\appsettings.json",
@@ -145,7 +182,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 18,
               "Title": "IMessage.cs",
               "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Contract\\Abstractions\\IMessage\\IMessage.cs",
               "RelativeDocumentMoniker": "src\\MassRabit.Contract\\Abstractions\\IMessage\\IMessage.cs",
@@ -173,17 +210,17 @@
         },
         {
           "DockedWidth": 227,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 10,
               "Title": "ServiceCollectionExtension.cs",
               "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Producer.API\\DependencyInjection\\Extensions\\ServiceCollectionExtension.cs",
               "RelativeDocumentMoniker": "src\\MassRabit.Producer.API\\DependencyInjection\\Extensions\\ServiceCollectionExtension.cs",
               "ToolTip": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Producer.API\\DependencyInjection\\Extensions\\ServiceCollectionExtension.cs",
               "RelativeToolTip": "src\\MassRabit.Producer.API\\DependencyInjection\\Extensions\\ServiceCollectionExtension.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAowB0AAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAgwCkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-18T08:57:22.707Z",
               "IsPinned": true,
@@ -191,7 +228,72 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MasstransitConfiguration.cs",
+              "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Consumer.API\\DependencyInjection\\Options\\MasstransitConfiguration.cs",
+              "RelativeDocumentMoniker": "src\\MassRabit.Consumer.API\\DependencyInjection\\Options\\MasstransitConfiguration.cs",
+              "ToolTip": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Consumer.API\\DependencyInjection\\Options\\MasstransitConfiguration.cs",
+              "RelativeToolTip": "src\\MassRabit.Consumer.API\\DependencyInjection\\Options\\MasstransitConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T08:28:42.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "MasstransitConfiguration.cs",
+              "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Producer.API\\DependencyInjection\\Options\\MasstransitConfiguration.cs",
+              "RelativeDocumentMoniker": "src\\MassRabit.Producer.API\\DependencyInjection\\Options\\MasstransitConfiguration.cs",
+              "ToolTip": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Producer.API\\DependencyInjection\\Options\\MasstransitConfiguration.cs",
+              "RelativeToolTip": "src\\MassRabit.Producer.API\\DependencyInjection\\Options\\MasstransitConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T08:28:30.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Producer.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\MassRabit.Producer.API\\appsettings.Development.json",
+              "ToolTip": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Producer.API\\appsettings.Development.json",
+              "RelativeToolTip": "src\\MassRabit.Producer.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-24T08:27:29.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Consumer.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\MassRabit.Consumer.API\\appsettings.Development.json",
+              "ToolTip": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Consumer.API\\appsettings.Development.json",
+              "RelativeToolTip": "src\\MassRabit.Consumer.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-24T08:27:13.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FaxNotificationConsumerHander.cs",
+              "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Consumer.API\\Usecases\\Events\\FaxNotificationConsumerHander.cs",
+              "RelativeDocumentMoniker": "src\\MassRabit.Consumer.API\\Usecases\\Events\\FaxNotificationConsumerHander.cs",
+              "ToolTip": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Consumer.API\\Usecases\\Events\\FaxNotificationConsumerHander.cs",
+              "RelativeToolTip": "src\\MassRabit.Consumer.API\\Usecases\\Events\\FaxNotificationConsumerHander.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T08:26:39.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "CommandSendNotificationConsumerHander.cs",
               "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Consumer.API\\Usecases\\Commands\\CommandSendNotificationConsumerHander.cs",
               "RelativeDocumentMoniker": "src\\MassRabit.Consumer.API\\Usecases\\Commands\\CommandSendNotificationConsumerHander.cs",
@@ -204,7 +306,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 14,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Consumer.API\\Program.cs",
               "RelativeDocumentMoniker": "src\\MassRabit.Consumer.API\\Program.cs",
@@ -217,7 +319,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "Command.cs",
               "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Contract\\IntegrationEvents\\Command.cs",
               "RelativeDocumentMoniker": "src\\MassRabit.Contract\\IntegrationEvents\\Command.cs",
@@ -230,20 +332,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 8,
               "Title": "EmailNotificationConsumerHander.cs",
               "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Consumer.API\\Usecases\\Events\\EmailNotificationConsumerHander.cs",
               "RelativeDocumentMoniker": "src\\MassRabit.Consumer.API\\Usecases\\Events\\EmailNotificationConsumerHander.cs",
               "ToolTip": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Consumer.API\\Usecases\\Events\\EmailNotificationConsumerHander.cs",
               "RelativeToolTip": "src\\MassRabit.Consumer.API\\Usecases\\Events\\EmailNotificationConsumerHander.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T03:12:49.45Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 15,
               "Title": "EmailNotificationConsumer.cs",
               "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Consumer.API\\MessageBus\\Consumer\\Events\\EmailNotificationConsumer.cs",
               "RelativeDocumentMoniker": "src\\MassRabit.Consumer.API\\MessageBus\\Consumer\\Events\\EmailNotificationConsumer.cs",
@@ -256,7 +358,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 19,
               "Title": "Consumer.cs",
               "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Consumer.API\\Abstractions\\Messages\\Consumers\\Consumer.cs",
               "RelativeDocumentMoniker": "src\\MassRabit.Consumer.API\\Abstractions\\Messages\\Consumers\\Consumer.cs",
@@ -269,7 +371,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 16,
               "Title": "INotification.cs",
               "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Contract\\Abstractions\\IMessage\\INotification.cs",
               "RelativeDocumentMoniker": "src\\MassRabit.Contract\\Abstractions\\IMessage\\INotification.cs",
@@ -282,26 +384,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 12,
               "Title": "DomainEvent.cs",
               "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Contract\\IntegrationEvents\\DomainEvent.cs",
               "RelativeDocumentMoniker": "src\\MassRabit.Contract\\IntegrationEvents\\DomainEvent.cs",
               "ToolTip": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Contract\\IntegrationEvents\\DomainEvent.cs",
               "RelativeToolTip": "src\\MassRabit.Contract\\IntegrationEvents\\DomainEvent.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAMwB8AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-19T09:43:03.158Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 11,
               "Title": "ProducerController.cs",
               "DocumentMoniker": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Producer.API\\Controllers\\ProducerController.cs",
               "RelativeDocumentMoniker": "src\\MassRabit.Producer.API\\Controllers\\ProducerController.cs",
               "ToolTip": "E:\\PROJECT_CAMXOAAAA\\SELF_TRAINING_FOLDER\\.NET_Projects\\A999_DotNet_Microservices\\TranDongCourse\\MassTransitRabbitMQ\\src\\MassRabit.Producer.API\\Controllers\\ProducerController.cs",
               "RelativeToolTip": "src\\MassRabit.Producer.API\\Controllers\\ProducerController.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAEwFMAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwD4AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-19T09:02:15.165Z",
               "EditorCaption": ""
