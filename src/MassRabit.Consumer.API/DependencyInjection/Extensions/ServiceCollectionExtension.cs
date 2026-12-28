@@ -1,8 +1,11 @@
-﻿using MassRabit.Consumer.API.DependencyInjection.Options;
+﻿using CorrelationId.Abstractions;
+using MassRabit.Consumer.API.DependencyInjection.Options;
 using MassRabit.Consumer.API.MessageBus.Consumer.Events;
+using MassRabit.Contract.Abstractions.IMessage;
 using MassRabit.Contract.Constants;
 using MassRabit.Contract.JsonConverters;
 using MassTransit;
+using MassTransit.Configuration;
 using MasstransitRabbitMQ.Consumer.API.PipeObservers;
 using Newtonsoft.Json;
 using RabbitMQ.Client;
@@ -118,6 +121,19 @@ namespace MassRabit.Consumer.API.DependencyInjection.Extensions
                     bus.ConnectConsumeObserver(new LoggingConsumeObserver());
                     bus.ConnectPublishObserver(new LoggingPublishObserver());
                     bus.ConnectSendObserver(new LoggingSendObserver());
+
+                    //Configure CorrelationId for send commands
+                    bus.ConfigureSend(pipe => pipe.AddPipeSpecification(new DelegatePipeSpecification<SendContext<INotification>>(ctx =>
+                    {
+                        var accessor = context.GetRequiredService<ICorrelationContextAccessor>();
+                        ctx.CorrelationId = new(accessor.CorrelationContext.CorrelationId);
+                    })));
+
+                    //Configure CorrelationId for publish events forward
+                    bus.ConfigurePublish(pipe => pipe.AddPipeSpecification(new DelegatePipeSpecification<PublishContext<INotification>>(ctx =>
+                    {
+                        ctx.CorrelationId = ctx.InitiatorId;
+                    })));
                     #endregion
 
                     //Rename for RootExchange and setup for Consumer also

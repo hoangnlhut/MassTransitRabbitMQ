@@ -1,5 +1,8 @@
 
+using CorrelationId;
+using CorrelationId.DependencyInjection;
 using MassRabit.Producer.API.DependencyInjection.Extensions;
+using Microsoft.AspNetCore.HttpLogging;
 using Serilog;
 
 namespace MassRabit.Producer.API
@@ -18,14 +21,40 @@ namespace MassRabit.Producer.API
             builder.Logging.ClearProviders().AddSerilog();
             builder.Host.UseSerilog();
 
+            builder.Host.ConfigureServices((context, services) =>
+            {
+                services.AddProblemDetails();
 
-            // Add services to the container.
-            builder.Services.AddControllers();
-            // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
-            builder.Services.AddOpenApi();
+                services.AddCors(options =>
+                {
+                    options.AddDefaultPolicy(policy =>
+                    {
+                        policy.AllowAnyOrigin()
+                            .AllowAnyHeader()
+                            .AllowAnyMethod();
+                    });
+                });
 
-            // Add Masstransit configuration
-            builder.Services.AddConfigMasstransitRabbitMQ(builder.Configuration);
+                services.AddDefaultCorrelationId(options =>
+                {
+                    options.RequestHeader = options.ResponseHeader = options.LoggingScopeKey = "CorrelationId";
+                    options.AddToLoggingScope = true;
+                    options.UpdateTraceIdentifier = true;
+                });
+
+                services.AddHttpLogging(options =>
+                {
+                    options.LoggingFields = HttpLoggingFields.All;
+                });
+
+                // Add services to the container.
+                builder.Services.AddControllers();
+                // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
+                builder.Services.AddOpenApi();
+
+                // Add Masstransit configuration
+                builder.Services.AddConfigMasstransitRabbitMQ(builder.Configuration);
+            });
 
             var app = builder.Build();
 
@@ -40,6 +69,10 @@ namespace MassRabit.Producer.API
                     options.SwaggerEndpoint("/openapi/v1.json", "v1");
                 });
             }
+
+            app.UseCorrelationId();
+            app.UseCors();
+            app.UseSerilogRequestLogging();
 
             app.UseHttpsRedirection();
 
