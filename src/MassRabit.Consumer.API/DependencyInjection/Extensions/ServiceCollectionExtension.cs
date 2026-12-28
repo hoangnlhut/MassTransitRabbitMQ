@@ -1,7 +1,9 @@
 ﻿using MassRabit.Consumer.API.DependencyInjection.Options;
 using MassRabit.Consumer.API.MessageBus.Consumer.Events;
 using MassRabit.Contract.Constants;
+using MassRabit.Contract.JsonConverters;
 using MassTransit;
+using Newtonsoft.Json;
 using RabbitMQ.Client;
 using System.Reflection;
 
@@ -93,6 +95,23 @@ namespace MassRabit.Consumer.API.DependencyInjection.Extensions
                         });
                     });
                     #endregion
+
+                    #region config for tracing log
+                    bus.UseNewtonsoftJsonSerializer();
+
+                    bus.ConfigureNewtonsoftJsonSerializer(settings =>
+                    {
+                        settings.Converters.Add(new TypeNameHandlingConverter(TypeNameHandling.Objects));
+                        settings.Converters.Add(new DateOnlyJsonConverter());
+                        settings.Converters.Add(new ExpirationDateOnlyJsonConverter());
+                    });
+
+                    bus.ConfigureNewtonsoftJsonDeserializer(settings =>
+                    {
+                        settings.Converters.Add(new TypeNameHandlingConverter(TypeNameHandling.Objects));
+                        settings.Converters.Add(new DateOnlyJsonConverter());
+                        settings.Converters.Add(new ExpirationDateOnlyJsonConverter());
+                    });
 
                     //Rename for RootExchange and setup for Consumer also
                     bus.MessageTopology.SetEntityNameFormatter(new KebabCaseEntityNameFormatter());

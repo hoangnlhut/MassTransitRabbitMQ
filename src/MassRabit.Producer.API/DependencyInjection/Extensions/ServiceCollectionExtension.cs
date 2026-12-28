@@ -1,7 +1,9 @@
 ﻿using MassRabit.Contract.Abstractions.IMessage;
 using MassRabit.Contract.IntegrationEvents;
+using MassRabit.Contract.JsonConverters;
 using MassRabit.Producer.API.DependencyInjection.Options;
 using MassTransit;
+using Newtonsoft.Json;
 using RabbitMQ.Client;
 
 namespace MassRabit.Producer.API.DependencyInjection.Extensions
@@ -38,6 +40,25 @@ namespace MassRabit.Producer.API.DependencyInjection.Extensions
                         //use type fied of message for routing key : email | sms |.....
                         x.UseRoutingKeyFormatter(context => context.Message.Type.ToString());
                     });
+                    #endregion
+
+                    #region config for tracing log
+                    bus.UseNewtonsoftJsonSerializer();
+
+                    bus.ConfigureNewtonsoftJsonSerializer(settings =>
+                    {
+                        settings.Converters.Add(new TypeNameHandlingConverter(TypeNameHandling.Objects));
+                        settings.Converters.Add(new DateOnlyJsonConverter());
+                        settings.Converters.Add(new ExpirationDateOnlyJsonConverter());
+                    });
+
+                    bus.ConfigureNewtonsoftJsonDeserializer(settings =>
+                    {
+                        settings.Converters.Add(new TypeNameHandlingConverter(TypeNameHandling.Objects));
+                        settings.Converters.Add(new DateOnlyJsonConverter());
+                        settings.Converters.Add(new ExpirationDateOnlyJsonConverter());
+                    });
+
                     #endregion
 
 
