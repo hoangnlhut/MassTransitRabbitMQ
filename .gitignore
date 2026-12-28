@@ -163,3 +163,4 @@ $RECYCLE.BIN/
 .DS_Store
 
 
+/`src/MassRabit.Consumer.API/DependencyInjection/Extensions

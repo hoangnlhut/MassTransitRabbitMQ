@@ -53,6 +53,7 @@ namespace MassRabit.Producer.API.DependencyInjection.Extensions
                         settings.Converters.Add(new TypeNameHandlingConverter(TypeNameHandling.Objects));
                         settings.Converters.Add(new DateOnlyJsonConverter());
                         settings.Converters.Add(new ExpirationDateOnlyJsonConverter());
+                        return settings;
                     });
 
                     bus.ConfigureNewtonsoftJsonDeserializer(settings =>
@@ -60,6 +61,7 @@ namespace MassRabit.Producer.API.DependencyInjection.Extensions
                         settings.Converters.Add(new TypeNameHandlingConverter(TypeNameHandling.Objects));
                         settings.Converters.Add(new DateOnlyJsonConverter());
                         settings.Converters.Add(new ExpirationDateOnlyJsonConverter());
+                        return settings;
                     });
 
 
@@ -74,6 +76,15 @@ namespace MassRabit.Producer.API.DependencyInjection.Extensions
                         var accessor = context.GetRequiredService<ICorrelationContextAccessor>();
                         ctx.CorrelationId = new(accessor.CorrelationContext.CorrelationId);
                     })));
+
+                    //Configure CorrelationId for BEGIN publish event
+                    // Cách này không chuẩn lắm vì cứ chuyển sang một bên lại sinh ra một id mới thì cũng khó trace
+
+                    //bus.ConfigurePublish(pipe => pipe.AddPipeSpecification(new DelegatePipeSpecification<PublishContext<INotification>>(ctx =>
+                    //{
+                    //    var accessor = context.GetRequiredService<ICorrelationContextAccessor>();
+                    //    ctx.CorrelationId = new(accessor.CorrelationContext.CorrelationId);
+                    //})));
 
                     //Configure CorrelationId for publish events forward
                     bus.ConfigurePublish(pipe => pipe.AddPipeSpecification(new DelegatePipeSpecification<PublishContext<INotification>>(ctx =>

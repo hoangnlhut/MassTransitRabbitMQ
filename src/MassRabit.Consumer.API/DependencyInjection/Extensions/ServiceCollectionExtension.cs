@@ -108,6 +108,7 @@ namespace MassRabit.Consumer.API.DependencyInjection.Extensions
                         settings.Converters.Add(new TypeNameHandlingConverter(TypeNameHandling.Objects));
                         settings.Converters.Add(new DateOnlyJsonConverter());
                         settings.Converters.Add(new ExpirationDateOnlyJsonConverter());
+                        return settings;
                     });
 
                     bus.ConfigureNewtonsoftJsonDeserializer(settings =>
@@ -115,6 +116,7 @@ namespace MassRabit.Consumer.API.DependencyInjection.Extensions
                         settings.Converters.Add(new TypeNameHandlingConverter(TypeNameHandling.Objects));
                         settings.Converters.Add(new DateOnlyJsonConverter());
                         settings.Converters.Add(new ExpirationDateOnlyJsonConverter());
+                        return settings;
                     });
 
                     bus.ConnectReceiveObserver(new LoggingReceiveObserver());

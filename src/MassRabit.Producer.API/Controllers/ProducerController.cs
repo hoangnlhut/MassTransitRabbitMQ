@@ -30,7 +30,6 @@ namespace MassRabit.Producer.API.Controllers
                 Name = "Test SMS",
                 Description = "This is a test sms notification",
                 Type = NotificationType.sms,
-                TransactionId = Guid.CreateVersion7()
             };
 
 
@@ -52,7 +51,6 @@ namespace MassRabit.Producer.API.Controllers
                 Name = "Test Fax",
                 Description = "This is a test fax notification",
                 Type = NotificationType.fax,
-                TransactionId = Guid.CreateVersion7()
             };
 
 
@@ -73,7 +71,6 @@ namespace MassRabit.Producer.API.Controllers
                 Name = "Test Email",
                 Description = "This is a test email notification",
                 Type = NotificationType.email,
-                TransactionId = Guid.CreateVersion7()
             };
 
             using var cancellationTokenSource = new CancellationTokenSource(TimeSpan.FromSeconds(30));
@@ -94,7 +91,6 @@ namespace MassRabit.Producer.API.Controllers
                 Name = "Test Email Command",
                 Description = "This is a test email notification Command",
                 Type = NotificationType.email,
-                TransactionId = Guid.CreateVersion7()
             };
 
             var endpoint = await _bus.GetSendEndpoint(Address<Command.CommandSendNotification>());
