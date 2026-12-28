@@ -3,6 +3,7 @@ using MassRabit.Consumer.API.MessageBus.Consumer.Events;
 using MassRabit.Contract.Constants;
 using MassRabit.Contract.JsonConverters;
 using MassTransit;
+using MasstransitRabbitMQ.Consumer.API.PipeObservers;
 using Newtonsoft.Json;
 using RabbitMQ.Client;
 using System.Reflection;
@@ -112,6 +113,12 @@ namespace MassRabit.Consumer.API.DependencyInjection.Extensions
                         settings.Converters.Add(new DateOnlyJsonConverter());
                         settings.Converters.Add(new ExpirationDateOnlyJsonConverter());
                     });
+
+                    bus.ConnectReceiveObserver(new LoggingReceiveObserver());
+                    bus.ConnectConsumeObserver(new LoggingConsumeObserver());
+                    bus.ConnectPublishObserver(new LoggingPublishObserver());
+                    bus.ConnectSendObserver(new LoggingSendObserver());
+                    #endregion
 
                     //Rename for RootExchange and setup for Consumer also
                     bus.MessageTopology.SetEntityNameFormatter(new KebabCaseEntityNameFormatter());

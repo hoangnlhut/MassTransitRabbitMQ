@@ -2,6 +2,7 @@
 using MassRabit.Contract.IntegrationEvents;
 using MassRabit.Contract.JsonConverters;
 using MassRabit.Producer.API.DependencyInjection.Options;
+using MassRabit.Producer.API.PipeObservers;
 using MassTransit;
 using Newtonsoft.Json;
 using RabbitMQ.Client;
@@ -59,6 +60,11 @@ namespace MassRabit.Producer.API.DependencyInjection.Extensions
                         settings.Converters.Add(new ExpirationDateOnlyJsonConverter());
                     });
 
+
+                    bus.ConnectReceiveObserver(new LoggingReceiveObserver());
+                    bus.ConnectConsumeObserver(new LoggingConsumeObserver());
+                    bus.ConnectPublishObserver(new LoggingPublishObserver());
+                    bus.ConnectSendObserver(new LoggingSendObserver());
                     #endregion
 
 
